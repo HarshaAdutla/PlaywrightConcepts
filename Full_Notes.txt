@@ -1,0 +1,46 @@
+
+
+We Can See The Full Notes Of Playwright In The Mentioned Link:
+
+https://www.notion.so/Playwright-28d7b63864db8080be58c1f1822c62a9?source=copy_link
+
+
+Playwright is browser automation tool which helps us automate any websites. Playwright is also good in API automation.
+Playwright is a pytest package, so we need to have pytest in our system before installing playwright.
+Playwright comes with inbuild waiting systems so we dont have to mention wait timings explicitly this is the biggest advantage of playwright. And
+we can also do the api automation also. So with one tool we can perform both UI and API automation. And it supports multiple languages.
+
+
+In pytest-selenium we have seen the fixtures right, same way we have some fixtures in playwright too.
+In pytest-selenium we have defined the fixtures in conftest file, by marking them as fixture.
+
+But in playwright we have some fixtures which are predefined, so we can directly use them.
+Playwright and Page are predefined fixtures, which means they already some functionalities which we can directly use in the tests.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

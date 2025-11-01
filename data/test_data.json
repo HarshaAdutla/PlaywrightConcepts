@@ -1,0 +1,15 @@
+{"Login data":
+  {
+    "userEmail": "tester0507@gmail.com",
+    "userPassword": "Tester@0507"
+  },
+  "single_order_data":
+          {
+            "orders": [{"country": "India", "productOrderedId": "68a961459320a140fe1ca57a"}]
+          },
+  "multi_order_data":
+          {
+            "orders": [{"country": "India", "productOrderedId": "68a961459320a140fe1ca57a"},
+                        {"country": "India", "productOrderedId": "68a961719320a140fe1ca57c"}]
+          }
+}
